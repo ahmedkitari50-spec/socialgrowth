@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Growth | Agence Digitale Agadir & Laayoune | Plus de Clients</title>
+    <meta name="description" content="On vous ramène des clients, pas juste des vues. Agence digitale experte en Meta Ads, création de contenu (Reels, TikTok) et sites web à Agadir et Laayoune.">
+    <meta name="keywords" content="agence digitale Maroc, publicité Facebook Maroc, création contenu Agadir, agence marketing Laayoune, Meta Ads Maroc, site web Agadir">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#6028FF',
+                            light: '#8B5CF6',
+                            dark: '#4C1D95'
+                        },
+                        dark: {
+                            bg: '#0A0A0A',
+                            card: '#141414',
+                            border: '#262626'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Utilities & Animations */
+        body { background-color: #0A0A0A; color: #FFFFFF; }
+        .brand-gradient-text {
+            background: linear-gradient(to right, #8B5CF6, #6028FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glass-card {
+            background: rgba(20, 20, 20, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        /* Floating WhatsApp Pulse */
+        @keyframes pulse-wa {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .wa-float {
+            animation: pulse-wa 2s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand selection:text-white">
+
+    <!-- Configuration WhatsApp -->
+    <!-- Remplacez le numéro ci-dessous par votre vrai numéro WhatsApp -->
+    <script>
+        const whatsappNumber = "212600000000"; 
+        const whatsappMessage = encodeURIComponent("Salam, je veux un audit gratuit pour mon business");
+        const whatsappLink = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+        
+        // Fonction pour ouvrir WhatsApp (utilisée sur les boutons)
+        function openWhatsApp() {
+            window.open(whatsappLink, '_blank');
+        }
+    </script>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-card border-b border-dark-border transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <svg viewBox="0 0 100 100" class="w-8 h-8 text-brand" fill="currentColor">
+                        <circle cx="25" cy="35" r="15" />
+                        <rect x="40" y="35" width="26" height="80" rx="13" transform="rotate(-35 53 75)" />
+                    </svg>
+                    <div class="flex flex-col justify-center -space-y-1">
+                        <span class="font-bold text-xl tracking-widest text-white leading-none">SOCIAL</span>
+                        <span class="font-bold text-sm tracking-widest text-brand leading-none">GROWTH</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#services" class="text-gray-300 hover:text-white transition-colors text-sm font-medium">Services</a>
+                    <a href="#resultats" class="text-gray-300 hover:text-white transition-colors text-sm font-medium">Résultats</a>
+                    <a href="#processus" class="text-gray-300 hover:text-white transition-colors text-sm font-medium">Notre Process</a>
+                    <button onclick="openWhatsApp()" class="bg-white text-dark-bg px-6 py-2.5 rounded-full font-bold hover:bg-brand hover:text-white transition-colors duration-300 text-sm">
+                        Audit Gratuit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex items-center min-h-screen">
+        <!-- Background Elements -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-brand opacity-[0.05] rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-white opacity-[0.02] rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-dark-border border border-gray-800 text-xs font-medium text-gray-300 mb-8 reveal">
+                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                Disponibles sur Agadir & Laayoune
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 reveal" style="transition-delay: 100ms;">
+                On vous ramène des <span class="brand-gradient-text">clients</span>,<br class="hidden md:block" /> pas juste des vues.
+            </h1>
+            
+            <p class="mt-4 text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-10 reveal" style="transition-delay: 200ms;">
+                Fini le bla-bla. Nous sommes l'agence digitale spécialisée en création de contenu percutant, Meta Ads ultra-ciblés, sites web qui convertissent et filming directement dans vos locaux.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4 reveal" style="transition-delay: 300ms;">
+                <button onclick="openWhatsApp()" class="group relative px-8 py-4 bg-brand text-white rounded-full font-bold text-lg hover:bg-brand-light transition-all duration-300 shadow-[0_0_30px_rgba(96,40,255,0.3)] hover:shadow-[0_0_40px_rgba(96,40,255,0.5)] overflow-hidden">
+                    <span class="relative z-10 flex items-center justify-center gap-2">
+                        Audit GRATUIT sur WhatsApp
+                        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </span>
+                </button>
+                <a href="#services" class="px-8 py-4 bg-transparent border border-gray-700 text-white rounded-full font-bold text-lg hover:bg-white hover:text-dark-bg transition-all duration-300 flex items-center justify-center">
+                    Voir nos services
+                </a>
+            </div>
+            
+            <p class="mt-6 text-sm text-gray-500 font-medium reveal" style="transition-delay: 400ms;">
+                Restaurants • Salons • Salles de sport • Cliniques • Agences
+            </p>
+        </div>
+    </section>
+
+    <!-- Social Proof / Metrics Strip -->
+    <div class="border-y border-dark-border bg-dark-bg relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-dark-border">
+                <div class="reveal">
+                    <div class="text-3xl md:text-4xl font-bold text-white mb-1">+20</div>
+                    <div class="text-xs md:text-sm text-gray-400 font-medium uppercase tracking-wider">Clients / Semaine pour nos partenaires</div>
+                </div>
+                <div class="reveal" style="transition-delay: 100ms;">
+                    <div class="text-3xl md:text-4xl font-bold text-brand mb-1">x4</div>
+                    <div class="text-xs md:text-sm text-gray-400 font-medium uppercase tracking-wider">Retour sur Investissement (ROAS)</div>
+                </div>
+                <div class="reveal" style="transition-delay: 200ms;">
+                    <div class="text-3xl md:text-4xl font-bold text-white mb-1">+150%</div>
+                    <div class="text-xs md:text-sm text-gray-400 font-medium uppercase tracking-wider">Engagement sur les réseaux</div>
+                </div>
+                <div class="reveal" style="transition-delay: 300ms;">
+                    <div class="text-3xl md:text-4xl font-bold text-white mb-1">2</div>
+                    <div class="text-xs md:text-sm text-gray-400 font-medium uppercase tracking-wider">Villes couvertes (Agadir, Laayoune)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-dark-bg relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="text-brand text-sm font-bold uppercase tracking-widest mb-2">Notre Expertise</h2>
+                <h3 class="text-3xl md:text-5xl font-bold mb-6">Tout ce qu'il faut pour dominer votre marché local.</h3>
+                <p class="text-gray-400 text-lg">On ne fait pas de l'art, on fait du business. Chaque service est pensé pour une seule chose : générer du chiffre d'affaires.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl hover:border-brand/50 transition-colors duration-300 group reveal">
+                    <div class="w-14 h-14 bg-white/5 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-3">Création de Contenu</h4>
+                    <p class="text-gray-400 mb-6 line-clamp-3">Des vidéos (Reels, TikTok) et un shooting pro qui attirent l'attention et donnent envie d'acheter. Kanjibou likom contenu li kaybi3.</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Vidéos virales (Reels/TikTok)</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Photographie professionnelle</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Rédaction de scripts persuasifs</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl hover:border-brand/50 transition-colors duration-300 group reveal" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 bg-white/5 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-3">Meta Ads (FB/Insta)</h4>
+                    <p class="text-gray-400 mb-6">Publicité ciblée comme un sniper pour toucher les gens de votre ville prêts à sortir leur portefeuille. Fini les boosts qui ne rapportent rien.</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Ciblage ultra-précis (Géolocalisation)</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Optimisation du budget quotidien</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Génération de leads sur WhatsApp/Appels</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl hover:border-brand/50 transition-colors duration-300 group reveal">
+                    <div class="w-14 h-14 bg-white/5 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-3">Création de Sites Web</h4>
+                    <p class="text-gray-400 mb-6">Une vitrine digitale professionnelle, rapide et optimisée pour vendre 24h/24 et 7j/7. Votre meilleur vendeur ne dort jamais.</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Design moderne et mobile-first</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Vitesse de chargement optimale</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Optimisation SEO Local</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl hover:border-brand/50 transition-colors duration-300 group reveal" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 bg-white/5 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-7 h-7 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-3">Filming à Domicile</h4>
+                    <p class="text-gray-400 mb-6">On se déplace chez vous (Agadir & Laayoune) avec notre matériel cinéma. Montrez la vraie qualité de votre service/produit. Vous ne vous occupez de rien.</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Déplacement sur site</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Éclairage & Audio professionnels</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Direction artistique sur place</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="processus" class="py-24 bg-[#050505] relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Comment on travaille ?</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Un système simple en 4 étapes pour transformer des inconnus en clients fidèles.</p>
+            </div>
+
+            <div class="relative">
+                <!-- Ligne de connexion cachée sur mobile -->
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-dark-border -translate-y-1/2 z-0"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
+                    <!-- Step 1 -->
+                    <div class="relative text-center reveal">
+                        <div class="w-16 h-16 mx-auto bg-dark-bg border-2 border-brand rounded-full flex items-center justify-center text-xl font-bold text-brand mb-6 shadow-[0_0_15px_rgba(96,40,255,0.2)]">1</div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Audit Gratuit</h4>
+                        <p class="text-gray-400 text-sm">On analyse votre présence actuelle et celle de vos concurrents. Zéro engagement.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative text-center reveal" style="transition-delay: 100ms;">
+                        <div class="w-16 h-16 mx-auto bg-dark-bg border-2 border-gray-700 rounded-full flex items-center justify-center text-xl font-bold text-white mb-6">2</div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Stratégie</h4>
+                        <p class="text-gray-400 text-sm">On crée un plan d'action sur-mesure (quel contenu, quel budget, quelle cible).</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative text-center reveal" style="transition-delay: 200ms;">
+                        <div class="w-16 h-16 mx-auto bg-dark-bg border-2 border-gray-700 rounded-full flex items-center justify-center text-xl font-bold text-white mb-6">3</div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Action & Ads</h4>
+                        <p class="text-gray-400 text-sm">On vient filmer, on monte les vidéos, on lance les publicités. Vous vous occupez de vos clients.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="relative text-center reveal" style="transition-delay: 300ms;">
+                        <div class="w-16 h-16 mx-auto bg-dark-bg border-2 border-green-500 rounded-full flex items-center justify-center text-xl font-bold text-green-500 mb-6 shadow-[0_0_15px_rgba(34,197,94,0.2)]">4</div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Résultats</h4>
+                        <p class="text-gray-400 text-sm">Votre téléphone sonne, les messages WhatsApp arrivent. On analyse et on scale (augmente).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Visual Proof -->
+    <section class="py-24 bg-dark-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+                <div class="max-w-2xl">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-4">Notre touche visuelle.</h2>
+                    <p class="text-gray-400">Des visuels qui reflètent la qualité de votre business. Finies les photos floues prises au smartphone.</p>
+                </div>
+                <button onclick="openWhatsApp()" class="mt-6 md:mt-0 text-brand hover:text-white font-bold flex items-center gap-2 transition-colors">
+                    Demander notre portfolio complet
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+            </div>
+
+            <!-- Portfolio Grid (Placeholders) -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+                <div class="aspect-square rounded-2xl overflow-hidden group reveal relative">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800" alt="Restaurant Marketing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-bold">Restaurants & Cafés</span>
+                    </div>
+                </div>
+                <div class="aspect-[4/5] rounded-2xl overflow-hidden group reveal relative md:col-span-1 col-span-2 row-span-2">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800" alt="Beauty Salon Marketing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-bold">Salons & Beauté</span>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-2xl overflow-hidden group reveal relative">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800" alt="Gym Marketing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-bold">Salles de Sport</span>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-2xl overflow-hidden group reveal relative">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800" alt="Clinic Marketing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-bold">Cabinets Médicaux</span>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-2xl overflow-hidden group reveal relative">
+                    <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&q=80&w=800" alt="Car Rental Marketing" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-bold">Location de Voitures</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Offer / Urgent CTA Section -->
+    <section class="py-24 relative overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-brand"></div>
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImEiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgNDBoNDBWMEgwem0yMCAyMGMtMTEuMDQ2IDAtMjAtOC45NTQtMjAtMjBTOC45NTQgMCAyMCAwczIwIDguOTU0IDIwIDIwLTguOTU0IDIwLTIwIDIweiIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuMDUiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNhKSIvPjwvc3ZnPg==')] opacity-20"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center text-white reveal">
+            <h2 class="text-4xl md:text-6xl font-black mb-6 uppercase tracking-tight">
+                Vous perdez des clients<br /> chaque jour.
+            </h2>
+            <p class="text-xl md:text-2xl font-medium mb-10 text-white/90">
+                Pendant que vous lisez ceci, vos concurrents attirent l'attention sur les réseaux. On peut régler ça rapidement.
+            </p>
+            
+            <div class="bg-dark-bg border border-dark-border p-8 md:p-10 rounded-3xl shadow-2xl mx-auto max-w-2xl transform rotate-1 hover:rotate-0 transition-transform duration-300">
+                <h3 class="text-2xl font-bold mb-4 text-white">Offre Spéciale : Audit 100% Gratuit</h3>
+                <p class="text-gray-400 mb-6 font-medium">On analyse votre business, on vous donne une stratégie claire. Si vous aimez, on travaille ensemble. Sinon, vous gardez la stratégie gratuitement. Zéro risque.</p>
+                <button onclick="openWhatsApp()" class="w-full bg-[#25D366] hover:bg-[#1DA851] text-white py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-3 transition-colors shadow-lg">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825.001 6.938 3.113 6.939 6.937-.001 3.825-3.113 6.938-6.939 6.938z"></path></svg>
+                    Parler sur WhatsApp (Réponse Rapide)
+                </button>
+                <p class="mt-4 text-xs text-gray-500 font-medium">Places limitées ce mois-ci pour garantir la qualité.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-bg border-t border-dark-border py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <svg viewBox="0 0 100 100" class="w-8 h-8 text-brand" fill="currentColor">
+                    <circle cx="25" cy="35" r="15" />
+                    <rect x="40" y="35" width="26" height="80" rx="13" transform="rotate(-35 53 75)" />
+                </svg>
+                <div class="flex flex-col justify-center -space-y-1">
+                    <span class="font-bold text-xl tracking-widest text-white leading-none">SOCIAL</span>
+                    <span class="font-bold text-sm tracking-widest text-brand leading-none">GROWTH</span>
+                </div>
+            </div>
+            
+            <div class="text-gray-500 text-sm">
+                Agences à Agadir & Laayoune, Maroc.
+            </div>
+            
+            <div class="text-gray-600 text-sm">
+                &copy; 2026 Social Growth. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <button onclick="openWhatsApp()" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-[0_4px_14px_0_rgba(37,211,102,0.39)] hover:bg-[#128C7E] transition-colors wa-float flex items-center justify-center group" aria-label="Contactez-nous sur WhatsApp">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825.001 6.938 3.113 6.939 6.937-.001 3.825-3.113 6.938-6.939 6.938z"></path></svg>
+        <span class="absolute right-full mr-4 bg-white text-black text-sm font-bold py-2 px-4 rounded-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-lg">
+            Audit Gratuit 👋
+        </span>
+    </button>
+
+    <!-- Scripts pour Animations et Navbar -->
+    <script>
+        // Navbar Effect on Scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-2', 'bg-dark-bg/90');
+                navbar.classList.remove('bg-transparent');
+            } else {
+                navbar.classList.remove('py-2', 'bg-dark-bg/90');
+                navbar.classList.add('bg-transparent');
+            }
+        });
+
+        // Intersection Observer for Scroll Animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Animates only once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach((element) => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
